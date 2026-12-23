@@ -7,7 +7,7 @@ I build practical digital solutions that help businesses improve operations, aut
 
 My work focuses on manufacturing digitization, enterprise applications, ERP workflows, business intelligence, and custom software development.
 
-🌐 **Portfolio:** https://digitalforge-aman.github.io/
+🌐 **Portfolio:** https://digitalforge-aman.github.io/portfolio/
 
 📧 **Email:** amankumarrai.dev@gmail.com
 
